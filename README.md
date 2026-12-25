@@ -1,6 +1,7 @@
 
 # DigitAI
 **[Try the Live Application](https://sneha-digitai.streamlit.app/)**
+
 A handwritten digit recognition system powered by a neural network built and trained from scratch using NumPy.
 
 DigitAI explores supervised learning, human feedback, fine-tuning and data augmentation without relying on pretrained models or external AI APIs for predictions.
